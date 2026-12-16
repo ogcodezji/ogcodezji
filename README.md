@@ -172,7 +172,7 @@ Building AI-powered products, automation systems, and developer-focused solution
 
 | Recognition | Details |
 |-------------|---------|
-| 2× Hackathon Winner | National-level product and innovation competitions |
+| 3× Hackathon Winner | National-level product and innovation competitions |
 | AI Product Builder | Developed AI automation and workflow systems |
 | Founder | Built and launched BrosAI |
 | Full Stack Developer | Delivered modern web applications and AI integrations |
